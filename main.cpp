@@ -7,7 +7,7 @@ int main() {
     cin >> mark;
 
     if (mark >= 50)
-        cout << "Successful" << endl;
+        cout << "Successed" << endl;
     else
         cout << "Failure" << endl;
 
